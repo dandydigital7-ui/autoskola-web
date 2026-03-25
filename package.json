@@ -1,0 +1,13 @@
+{
+  "name": "autoskola-d-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Demo web Autoškola - d",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "resend": "^4.7.0"
+  }
+}
